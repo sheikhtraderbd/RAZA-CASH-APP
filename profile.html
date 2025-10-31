@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - User App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header simple-header">
+            <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+            <h2>My Profile</h2>
+        </header>
+
+        <div class="card profile-header">
+            <i class="fas fa-user-circle profile-avatar"></i>
+            <h2 id="profile-name">User Name</h2>
+            <p id="profile-phone">+8801XXXXXXX</p>
+        </div>
+
+        <div class="card profile-stats">
+            <div class="stat-item">
+                <h3>Balance</h3>
+                <p id="profile-balance">৳0.00</p>
+            </div>
+            <div class="stat-item">
+                <h3>Active Plan</h3>
+                <p id="profile-plan">None</p>
+            </div>
+            <div class="stat-item">
+                <h3>Total Deposit</h3>
+                <p id="profile-total-deposit">৳0.00</p>
+            </div>
+            <div class="stat-item">
+                <h3>Total Withdraw</h3>
+                <p id="profile-total-withdraw">৳0.00</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <button id="logout-btn" class="btn btn-danger btn-full">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </div>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="packages.html" class="nav-item">
+            <i class="fas fa-box-open"></i>
+            <span>Plans</span>
+        </a>
+        <a href="tasks.html" class="nav-item">
+            <i class="fas fa-tasks"></i>
+            <span>Tasks</span>
+        </a>
+        <a href="profile.html" class="nav-item active">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>

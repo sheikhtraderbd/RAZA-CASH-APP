@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Withdraw - User App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header simple-header">
+            <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i></a>
+            <h2>Request Withdrawal</h2>
+        </header>
+
+        <div class="card">
+            <div class="balance-info">
+                <span>Available Balance:</span>
+                <span id="current-balance" class="balance-amount">৳0.00</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h3>Withdrawal Form</h3>
+            <form id="withdraw-form">
+                <div class="form-group">
+                    <label for="withdraw-amount">Amount (৳)</label>
+                    <input type="number" id="withdraw-amount" placeholder="e.g., 100" min="1" required>
+                </div>
+                <div class="form-group">
+                    <label for="withdraw-method">Withdraw Method</label>
+                    <select id="withdraw-method" required>
+                        <option value="">Select Method</option>
+                        <option value="Bkash">Bkash</option>
+                        <option value="Nagad">Nagad</option>
+                        <option value="USDT">USDT (TRC20)</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="wallet-number">Wallet Number / Address</label>
+                    <input type="text" id="wallet-number" placeholder="Enter your Bkash number or USDT address" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <nav class="bottom-nav">
+        <a href="index.html" class="nav-item">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </a>
+        <a href="packages.html" class="nav-item">
+            <i class="fas fa-box-open"></i>
+            <span>Plans</span>
+        </a>
+        <a href="tasks.html" class="nav-item">
+            <i class="fas fa-tasks"></i>
+            <span>Tasks</span>
+        </a>
+        <a href="profile.html" class="nav-item">
+            <i class="fas fa-user"></i>
+            <span>Profile</span>
+        </a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+</html>
